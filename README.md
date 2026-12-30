@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, here is John zhu👏
 
-<!--
-**zhujohn79-collabc/zhujohn79-collabc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A positive, proactive learner and AI newbie with zero coding background, but deeply passionate about everything AI. Love connecting with AI enthusiasts to grow together.
 
-Here are some ideas to get you started:
+### 🌱 About Me
+- 🔭 Currently exploring: Everything about AI & AI tools
+- 📚 Currently learning: Obsidian knowledge management & GitHub basics
+- 🤝 Looking to: Connect with AI enthusiasts and grow together
+- 📫 How to reach me: [X (Twitter)](https://x.com/johnzhujh)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Stay curious, keep learning.
+
+
